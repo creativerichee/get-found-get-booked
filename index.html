@@ -393,6 +393,32 @@
   .remitly{margin:14px 0 0;font-size:15px;color:var(--grey)}
   .remitly a{font-weight:600;display:inline-block;padding:8px 4px;text-underline-offset:3px}
 
+  /* contact — directly under payment, same quiet black/white */
+  .pay{padding-bottom:8px}
+  .contact{padding:56px 0 96px}
+  @media(min-width:860px){.contact{padding:72px 0 112px}}
+  .contact-inner{max-width:620px;margin-inline:auto;text-align:center}
+  .contact-inner .kicker{margin-bottom:18px}
+  .contact-inner .sub{color:var(--grey);margin:0 auto 32px;font-size:16.5px}
+  .contact-options{display:grid;gap:12px;text-align:left}
+  .contact-option{display:flex;align-items:center;gap:16px;min-height:64px;
+    padding:14px 20px;border:1px solid var(--line-2);border-radius:20px;
+    background:#fff;color:var(--black);text-decoration:none;
+    font-weight:600;font-size:16px;letter-spacing:-.01em;
+    transition:border-color .18s,background .18s,transform .18s}
+  .contact-option:hover{border-color:var(--black);transform:translateY(-1px)}
+  .contact-option:active{transform:scale(.99)}
+  .contact-icon{flex:none;width:42px;height:42px;border-radius:50%;
+    background:var(--black);color:#fff;display:grid;place-items:center}
+  .contact-icon svg{width:21px;height:21px;display:block}
+  .contact-option .contact-arrow{margin-left:auto;color:var(--grey-2);font-weight:400;font-size:19px;line-height:1}
+  @media(min-width:640px){
+    .contact-options{grid-template-columns:repeat(3,1fr)}
+    .contact-option{flex-direction:column;justify-content:center;text-align:center;
+      gap:14px;min-height:132px;padding:24px 14px}
+    .contact-option .contact-arrow{display:none}
+  }
+
   footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--grey-2);font-size:13.5px}
   /* One line: brand, byline and social icons on a single row,
      vertically centred, nothing wrapping or dropping below. */
@@ -1080,10 +1106,37 @@
 
         <a class="btn btn-primary pay-main" href="https://paystack.shop/pay/17yttop6k2" target="_blank" rel="noopener">Pay through our online checkout — $197</a>
 
-        <p class="remitly">Prefer Remitly? <a href="#" data-placeholder="Message us and we&rsquo;ll send the Remitly transfer details.">Pay by Remitly transfer instead</a></p>
+        <p class="remitly">Prefer Remitly or wire transfer? <a href="#contact">Send me a message for details.</a></p>
 
         <div class="naira-note">
           <strong>Please note:</strong> the founding price is $197. Checkout is charged in Nigerian naira (about <strong>₦275,000</strong>) because our payment provider settles in Nigeria. Your bank will convert it and show roughly $197 on your statement, depending on your bank&rsquo;s exchange rate and fees.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-inner">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Questions or issues?</h2>
+        <p class="sub">Message me and I&rsquo;ll help.</p>
+        <div class="contact-options">
+          <a class="contact-option" href="https://wa.me/2348053649384?text=Hi%20Richard%2C%20I%20have%20a%20question%20about%20Get%20Found%2C%20Get%20Booked." target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9.2 8.8c.2-.5.6-.7 1-.6l.7 1.6c.1.3 0 .6-.2.8l-.4.4a6.4 6.4 0 0 0 2.7 2.7l.4-.4c.2-.2.5-.3.8-.2l1.6.7c.1.4-.1.8-.6 1-2.9 1.1-7.1-3.1-6-6Z" fill="currentColor" stroke="none"/></svg></span>
+            <span>Message on WhatsApp</span>
+            <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="contact-option" href="https://www.instagram.com/salonspabookingguy/" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+            <span>Message on Instagram</span>
+            <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="contact-option" href="mailto:creativerichee@gmail.com?subject=Get%20Found%2C%20Get%20Booked%20enquiry">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span>Email me</span>
+            <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </div>
